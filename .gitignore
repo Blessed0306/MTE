@@ -1,0 +1,15 @@
+# Ignore environment variables and secrets
+.env
+
+# Ignore Python cache folders
+__pycache__/
+*.pyc
+
+# Ignore Node dependencies
+node_modules/
+
+# Ignore system-specific files
+.DS_Store
+
+# Ignore all .txt files
+*.txt

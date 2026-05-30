@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Muneiwa Trading Enterprise — Professional fuel distribution, logistics and mining services across Limpopo, Gauteng, and Mpumalanga.">
+    <title>Muneiwa Trading Enterprise — Fuel, Logistics & Mining</title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── HEADER ─────────────────────────────── -->
+<header>
+    <nav>
+        <a href="#home" class="logo">
+            <img src="assets/img/logo.png" alt="Muneiwa Trading Enterprise">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#mining">Mining</a></li>
+            <li><a href="#values">Values</a></li>
+            <li><a href="#clients">Clients</a></li>
+            <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" onclick="closeMobile()">Home</a>
+        <a href="#services" onclick="closeMobile()">Services</a>
+        <a href="#mining" onclick="closeMobile()">Mining</a>
+        <a href="#values" onclick="closeMobile()">Values</a>
+        <a href="#clients" onclick="closeMobile()">Clients</a>
+        <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+</header>
+
+<!-- ── HERO ────────────────────────────────── -->
+<section class="hero" id="home">
+    <div class="hero-left">
+        <div class="hero-eyebrow">
+            <span>Est. 2015 · Reg. 2015/413547/07</span>
+        </div>
+        <h1>
+            Fuel &amp;
+            <span class="line-gold">Logistics</span>
+            Excellence
+        </h1>
+        <p class="hero-desc">Professional fuel distribution and logistics services across Limpopo, Gauteng, and Mpumalanga — powered by integrity, delivered with precision.</p>
+        <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Get In Touch</a>
+            <a href="#services" class="btn-ghost">Our Services</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-num">8+</div>
+                <div class="stat-label">Major Clients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">3</div>
+                <div class="stat-label">Provinces Served</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">10+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-right">
+        <div class="carousel" id="carousel">
+            <div class="carousel-slide active">
+                <img src="assets/img/carousel/img5.jpeg" alt="Muneiwa Operations">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/img7.jpeg" alt="Fuel Distribution">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/img8.jpeg" alt="Logistics Operations">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/diesel.jpeg" alt="Diesel Distribution">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/img9.jpeg" alt="Quality Service">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/img2.jpeg" alt="Mining Operations">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/img3.jpeg" alt="Mining Equipment">
+            </div>
+            <div class="carousel-slide">
+                <img src="assets/img/carousel/mines.jpg" alt="Mining Site">
+            </div>
+        </div>
+        <div class="carousel-overlay"></div>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+</section>
+
+<!-- ── TICKER STRIP ───────────────────────── -->
+<div class="sector-strip">
+    <div class="sector-strip-inner" id="stripInner">
+        <span>Fuel Distribution</span><span class="dot">·</span>
+        <span>Logistics Management</span><span class="dot">·</span>
+        <span>Mining Services</span><span class="dot">·</span>
+        <span>Quality Assurance</span><span class="dot">·</span>
+        <span>Timely Delivery</span><span class="dot">·</span>
+        <span>Supply Chain</span><span class="dot">·</span>
+        <span>Limpopo · Gauteng · Mpumalanga</span><span class="dot">·</span>
+        <!-- duplicate for seamless loop -->
+        <span>Fuel Distribution</span><span class="dot">·</span>
+        <span>Logistics Management</span><span class="dot">·</span>
+        <span>Mining Services</span><span class="dot">·</span>
+        <span>Quality Assurance</span><span class="dot">·</span>
+        <span>Timely Delivery</span><span class="dot">·</span>
+        <span>Supply Chain</span><span class="dot">·</span>
+        <span>Limpopo · Gauteng · Mpumalanga</span><span class="dot">·</span>
+    </div>
+</div>
+
+<!-- ── SERVICES ────────────────────────────── -->
+<section class="services" id="services">
+    <div class="services-inner">
+        <div class="services-header">
+            <div>
+                <div class="section-label">What We Do</div>
+                <h2 class="section-title">Comprehensive<br>Energy Solutions</h2>
+            </div>
+            <p class="section-desc">We specialize in fuel distribution and logistics solutions, ensuring timely and efficient service delivery to meet your operational energy needs across Southern Africa.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">⛽</span>
+                <h3>Fuel Distribution</h3>
+                <p>Reliable fuel supply and distribution services to depots and service stations across multiple provinces. We ensure your operations never run dry.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🚛</span>
+                <h3>Logistics Management</h3>
+                <p>Comprehensive logistics solutions including transportation, scheduling, and supply chain management for optimal efficiency.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">⏱</span>
+                <h3>Timely Delivery</h3>
+                <p>On-time delivery guaranteed. We understand the critical nature of fuel supply and prioritize punctuality in every contract.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">✓</span>
+                <h3>Quality Assurance</h3>
+                <p>All services comply with industry standards and safety regulations. We maintain rigorous quality control throughout our operations.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── MINING SECTION ─────────────────────── -->
+<section class="about" id="mining">
+    <div class="about-inner">
+        <div class="about-images">
+            <img class="about-img-main" src="assets/img/carousel/img4.jpeg" alt="Mining Operations">
+            <img class="about-img-accent" src="assets/img/carousel/img1.jpeg" alt="Mining Equipment">
+            <div class="about-gold-bar"></div>
+        </div>
+        <div class="about-content">
+            <div class="section-label">Mining &amp; Resources</div>
+            <h2 class="section-title">Beyond Fuel —<br>Into The Ground</h2>
+            <p class="section-desc">Muneiwa Trading Enterprise extends its expertise into the mining sector, providing equipment logistics, on-site fuel supply, and operational support for mining operations across Mpumalanga and Limpopo.</p>
+            <div class="about-features">
+                <div class="about-feature">
+                    <span class="about-feature-icon">⚙️</span>
+                    <div class="about-feature-text">
+                        <h4>Heavy Equipment Logistics</h4>
+                        <p>Transportation and deployment of Volvo articulated dump trucks and heavy mining machinery to active sites.</p>
+                    </div>
+                </div>
+                <div class="about-feature">
+                    <span class="about-feature-icon">🪨</span>
+                    <div class="about-feature-text">
+                        <h4>Coal &amp; Mineral Supply</h4>
+                        <p>Sourcing and distribution of quality coal and mineral aggregates to industrial and energy clients.</p>
+                    </div>
+                </div>
+                <div class="about-feature">
+                    <span class="about-feature-icon">🛢️</span>
+                    <div class="about-feature-text">
+                        <h4>On-Site Fuel Supply</h4>
+                        <p>Dedicated diesel and fuel supply contracts for mining operations, ensuring uninterrupted machinery operation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── QUALITY / VALUES ───────────────────── -->
+<section class="quality" id="values">
+    <div class="quality-inner">
+        <div class="quality-header">
+            <div class="section-label" style="justify-content:center;">Our Values</div>
+            <h2 class="section-title">Our Commitment<br>To Excellence</h2>
+            <p class="section-desc" style="margin:0 auto;">Muneiwa Trading Enterprise is dedicated to contributing to the satisfaction, growth, and prosperity of our clients and employees through unwavering quality standards.</p>
+        </div>
+        <div class="quality-grid">
+            <div class="quality-card">
+                <span class="quality-num">01</span>
+                <h4>Client Satisfaction</h4>
+                <p>Delivering products and services on time, at agreed prices, with complete customer satisfaction as our measure of success.</p>
+            </div>
+            <div class="quality-card">
+                <span class="quality-num">02</span>
+                <h4>First-Time Quality</h4>
+                <p>Understanding requirements fully to ensure efficient, correct results from the very first delivery — no rework, no delays.</p>
+            </div>
+            <div class="quality-card">
+                <span class="quality-num">03</span>
+                <h4>Safety Standards</h4>
+                <p>Maintaining secure working environments for all employees and safe, compliant service delivery at every touchpoint.</p>
+            </div>
+            <div class="quality-card">
+                <span class="quality-num">04</span>
+                <h4>Continuous Improvement</h4>
+                <p>Eliminating wastage, optimizing time management, and upholding our quality policy at all organizational levels.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── CLIENTS ────────────────────────────── -->
+<section class="clients" id="clients">
+    <div class="clients-inner">
+        <div class="clients-header">
+            <div>
+                <div class="section-label">Our Clients</div>
+                <h2 class="section-title">Trusted By<br>Industry Leaders</h2>
+            </div>
+            <p class="section-desc">Proud to serve major fuel distributors, depots, and mining operations across South Africa — building long-term partnerships on reliability and trust.</p>
+        </div>
+        <div class="clients-grid">
+            <div class="client-card">
+                <span class="client-num">01</span>
+                <span class="client-name">Venoil (Prellex)</span>
+                <span class="client-loc">Venda, Limpopo</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">02</span>
+                <span class="client-name">Lemba Oil</span>
+                <span class="client-loc">Venda, Limpopo</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">03</span>
+                <span class="client-name">Kuhle Fuels</span>
+                <span class="client-loc">Witbank, Mpumalanga</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">04</span>
+                <span class="client-name">Legend Diesel Depot</span>
+                <span class="client-loc">Kiblerpark, Gauteng</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">05</span>
+                <span class="client-name">Fill And Save Diesel Depot</span>
+                <span class="client-loc">Edenvale, Gauteng</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">06</span>
+                <span class="client-name">KGZ Energy</span>
+                <span class="client-loc">Benoni, Gauteng</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">07</span>
+                <span class="client-name">Mukundi Holdings</span>
+                <span class="client-loc">Sandton, Gauteng</span>
+            </div>
+            <div class="client-card">
+                <span class="client-num">08</span>
+                <span class="client-name">Maboko Mining</span>
+                <span class="client-loc">Belfast, Mpumalanga</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── CONTACT ────────────────────────────── -->
+<section class="contact" id="contact">
+    <div class="contact-inner">
+        <div class="contact-left">
+            <div class="section-label">Contact Us</div>
+            <h2 class="section-title">Let's Work<br>Together</h2>
+            <p class="section-desc">Ready to discuss your fuel distribution or logistics needs? Reach out to our team for a professional consultation.</p>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <div class="contact-item-icon">📍</div>
+                    <div class="contact-item-body">
+                        <h5>Office Address</h5>
+                        <p>Conner Barry, Hertzog &amp; Empire Road<br>Auckland Park, Johannesburg 2092</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon">📞</div>
+                    <div class="contact-item-body">
+                        <h5>Phone</h5>
+                        <a href="tel:+27615831030">+27 61 583 1030</a>
+                        <a href="tel:+27115160098">+27 11 516 0098</a>
+                        <a href="tel:+27711500648">+27 71 150 0648</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-item-icon">✉️</div>
+                    <div class="contact-item-body">
+                        <h5>Email</h5>
+                        <a href="mailto:info@muneiwate.co.za">info@muneiwate.co.za</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="contact-right">
+            <div class="contact-info-card">
+                <p>
+                    <strong>Muneiwa Trading Enterprise (Pty) Ltd</strong><br>
+                    Registration No: 2015/413547/07<br><br>
+                    Founded and led by T.B. Mulaudzi with extensive industry experience in fuel distribution and logistics across South Africa.<br><br>
+                    Serving clients across <strong>Limpopo · Gauteng · Mpumalanga</strong> with professionalism and integrity.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────── -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-logo">
+            <img src="assets/img/logo.png" alt="Muneiwa Trading Enterprise">
+        </div>
+        <div class="footer-text">
+            <p><strong>Muneiwa Trading Enterprise (Pty) Ltd</strong></p>
+            <p>© 2026 All Rights Reserved</p>
+        </div>
+        <div class="footer-reg">
+            <p>Reg: 2015/413547/07</p>
+            <p>Auckland Park, Johannesburg</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
